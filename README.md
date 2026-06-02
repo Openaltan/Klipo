@@ -39,11 +39,21 @@ Maksimum performans, minimum kaynak.
 - NVIDIA GPU (NVENC) — GeForce / RTX
 - WebView2 Runtime (Windows 11'de hazır gelir)
 
-## ⬇️ İndir
+## ⬇️ İndir & Kurulum
 
-En güncel sürüm için **[Releases](../../releases)** sayfasına git, `.zip`'i indir, çıkar ve `Klipo.exe`'yi çalıştır. Kurulum gerektirmez.
+İki seçenek de **[Releases](../../releases)** sayfasında:
 
-> Uygulama yeni bir sürüm yayınlandığında seni otomatik bilgilendirir.
+- **🛠️ Kurulum (önerilen)** — `Klipo-Setup-vX.exe`'yi indir ve çalıştır. Klipo'yu
+  bilgisayarına kurar: Başlat menüsüne ekler, **Yüklü uygulamalar** listesinde
+  görünür, isteğe bağlı **"Windows açılışında başlat"** seçeneği sunar ve tek
+  tıkla kaldırılabilir.
+- **📦 Taşınabilir (portable)** — `Klipo-vX-win64.zip`'i indir, çıkar ve
+  `Klipo.exe`'yi çalıştır. Kurulum yok; klasörü olduğu gibi taşıyabilirsin.
+
+> Her iki durumda da klipler varsayılan olarak **`Videolar\Klipo`** altına,
+> ayarlar **`%LOCALAPPDATA%\Klipo`** altına kaydedilir (kayıt klasörünü ilk
+> açılışta veya overlay'den değiştirebilirsin). Uygulama yeni bir sürüm
+> yayınlandığında seni otomatik bilgilendirir.
 
 ---
 
